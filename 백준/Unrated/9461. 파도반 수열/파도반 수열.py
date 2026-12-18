@@ -1,0 +1,10 @@
+n = int(input())
+
+p = [0] * 101
+p[1] = p[2] = p[3] = 1
+for i in range(4, 101):
+    p[i] = p[i-2] + p[i-3]
+
+for i in range(n):
+    x = int(input())
+    print(p[x])
