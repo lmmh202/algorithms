@@ -2,3 +2,4 @@ output/
 .cph/
 *.bin
 main.dSYM
+.vscode/
